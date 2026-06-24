@@ -1,0 +1,7 @@
+!yolo detect train \
+data=/content/head_dataset/data.yaml \
+model="/content/best (2).pt" \
+epochs=50 \
+imgsz=1280 \
+batch=8 \
+project=/content/drive/MyDrive/head_training

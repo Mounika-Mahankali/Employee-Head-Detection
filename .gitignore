@@ -1,0 +1,42 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+myenv/
+venv/
+env/
+.venv/
+pip-wheel-metadata/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs and caches
+*.log
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project outputs, uploads, and model weights
+output/
+results/
+uploads/
+*.pt
+*.pth
+
+# Archives
+*.zip
+*.tar.gz

@@ -1,0 +1,7 @@
+# Requirements for head_count project
+ultralytics
+torch
+torchvision
+opencv-python
+streamlit
+numpy
